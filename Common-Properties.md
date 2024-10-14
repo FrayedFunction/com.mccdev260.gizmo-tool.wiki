@@ -1,0 +1,1 @@
+These properties are shared by either all or nearly all gizmos. 
