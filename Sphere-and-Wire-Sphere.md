@@ -10,4 +10,5 @@ Draw a solid or wireframe sphere.
 
 # Unity Docs
 [Unity - Scripting API: Gizmos.DrawSphere](https://docs.unity3d.com/ScriptReference/Gizmos.DrawSphere.html)
+
 [Unity - Scripting API: Gizmos.DrawWireSphere](https://docs.unity3d.com/ScriptReference/Gizmos.DrawWireSphere.html)
