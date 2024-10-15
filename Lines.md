@@ -8,7 +8,7 @@ Draws a line from `Origin Transform` to a target position.
 | Type | Property | Result  |
 | ---- | -------- | ------- |
 | Transform | Target Transform | The referenced transform controls the end point of the line. |
-| Vector3 | Target Position  | _Only visible if `Target Transform` is null._ Directly Set the end point of the line as a world position. |
+| Vector3 | Target Position  | _Only visible if `Target Transform` is **null**._ <br> Directly Set the end point of the line as a world position. |
 
 ## Unity Docs
 [Unity - Scripting API: Gizmos.DrawLine](https://docs.unity3d.com/ScriptReference/Gizmos.DrawLine.html)
@@ -23,8 +23,8 @@ Draws multiple lines between pairs of points. More efficient than multiple Line 
 | Type | Property | Result  |
 | ---- | -------- | ------- |
 | bool | Use Transform Array | Use transforms instead of directly setting each point as a world position. |
-| Vector3[] | Points | _Visible if `UseTransformArray` is false._ Array of Vector3 point pairs for lines to be drawn between. |
-| Transform[] | Transform Points | _Visible if `Use Transform Array` is true._ Array of Transform point pairs for lines to be drawn between. |
+| Vector3[] | Points | _Visible if `UseTransformArray` is **false**._ <br> Array of Vector3 point pairs for lines to be drawn between. |
+| Transform[] | Transform Points | _Visible if `Use Transform Array` is **true**._ <br> Array of Transform point pairs for lines to be drawn between. |
 
 ## Unity Docs
 [Unity - Scripting API: Gizmos.DrawLineList](https://docs.unity3d.com/ScriptReference/Gizmos.DrawLineList.html)
@@ -41,8 +41,8 @@ Draw a line between each point in the list.
 | ---- | -------- | ------- |
 | bool | Use Transform Array | Use transforms instead of directly setting each point as a world position. |
 | bool | Looped | Should the last point in the array draw a line back to the first point. |
-| Vector3[] | Points | _Visible if `UseTransformArray` is false._ Array of Vector3 point pairs. |
-| Transform[] | Transform Points | _Visible if `Use Transform Array` is true._ Array of Transform point pairs.|
+| Vector3[] | Points | _Visible if `UseTransformArray` is **false**._ <br> Array of Vector3 point pairs. |
+| Transform[] | Transform Points | _Visible if `Use Transform Array` is **true**._ <br> Array of Transform point pairs.|
 
 ## Unity Docs
 [Unity - Scripting API: Gizmos.DrawLineStrip](https://docs.unity3d.com/ScriptReference/Gizmos.DrawLineStrip.html)
