@@ -1,4 +1,11 @@
-# Description
+# Runtime calls
+Any calls to `GizmoDrawer` in runtime scripts should be enclosed in `#if UNITY_EDITOR` tags to avoid errors in builds.
+
+## One Time Tasks
+Consider using `UnityEvents` as the broadcaster does not store a reference to the script listening, nothing will break in builds.
+
+## Advanced Tasks
+Consider abstracting managing gizmos to a single class enclosed in `#if UNITY_EDITOR` tags and isolate any runtime calls to the manager in the same way.
 
 # Public Methods
 | Type | Name | Result |
