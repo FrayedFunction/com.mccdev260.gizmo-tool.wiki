@@ -4,9 +4,9 @@
 Draw a solid or wireframe sphere.
 
 # Serialised Properties
-| Type | Property | Result  |
+| Type | `Property` | Result  |
 | ---- | -------- | ------- |
-| float | Radius | The size of the sphere. |
+| float | `Radius` | The size of the sphere. |
 
 # Unity Docs
 [Unity - Scripting API: Gizmos.DrawSphere](https://docs.unity3d.com/ScriptReference/Gizmos.DrawSphere.html)
