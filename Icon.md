@@ -8,10 +8,10 @@ _`Place the image file in the Assets/Gizmos folder.`_
 _`DrawIcon can be used to allow important objects in your game to be selected quickly.`_
 
 # Serialised Properties
-| Type | Property | Result  |
+| Type | `Property` | Result  |
 | ---- | -------- | ------- |
-| string | File Path String | The name of the file to be used as a gizmo, that's inside the `Assets/Gizmos` folder |
-| bool | Allow Scaling  | if true, gizmo will be affected by the 3D Icons scale slider in the Gizmos Menu. |
+| string | `File Path String` | The name of the file to be used as a gizmo, that's inside the `Assets/Gizmos` folder |
+| bool | `Allow Scaling`  | if true, gizmo will be affected by the 3D Icons scale slider in the Gizmos Menu. |
 
 # Unity Docs
 [Unity - Scripting API: Gizmos.DrawIcon](https://docs.unity3d.com/ScriptReference/Gizmos.DrawIcon.html)
