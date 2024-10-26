@@ -11,3 +11,4 @@
 * ### [Lines](https://github.com/MccDev260/com.mccdev260.gizmo-tool/wiki/Lines)
 * ### [Icon](https://github.com/MccDev260/com.mccdev260.gizmo-tool/wiki/Icon)
 * ### [GuiTexture](https://github.com/MccDev260/com.mccdev260.gizmo-tool/wiki/Gui-Texture)
+* ### [Raay](https://github.com/MccDev260/com.mccdev260.gizmo-tool/wiki/Ray)
