@@ -4,9 +4,9 @@
 Draw a solid or wireframe box.
 
 # Serialized Properties
-| Type | Property | Result  |
+| Type | `Property` | Result  |
 | ---- | -------- | ------- |
-| Vector3 | Scale | The scale of the cube independent of its game object. |
+| Vector3 | `Scale` | The scale of the cube independent of its game object. |
 
 # Unity Docs
 [Unity - Scripting API: Gizmos.DrawCube](https://docs.unity3d.com/ScriptReference/Gizmos.DrawCube.html)
