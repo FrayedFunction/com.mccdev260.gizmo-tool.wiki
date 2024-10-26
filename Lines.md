@@ -5,10 +5,10 @@
 Draws a line from `Origin Transform` to a target position.
 
 ## Serialized Properties
-| Type | Property | Result  |
+| Type | `Property` | Result  |
 | ---- | -------- | ------- |
-| Transform | Target Transform | The referenced transform controls the end point of the line. |
-| Vector3 | Target Position  | _Only visible if `Target Transform` is **null**._ <br> Directly Set the end point of the line as a world position. |
+| Transform | `Target Transform` | The referenced transform controls the end point of the line. |
+| Vector3 | `Target Position`  | _Only visible if `Target Transform` is **null**._ <br> Directly Set the end point of the line as a world position. |
 
 ## Unity Docs
 [Unity - Scripting API: Gizmos.DrawLine](https://docs.unity3d.com/ScriptReference/Gizmos.DrawLine.html)
@@ -20,11 +20,11 @@ Draws a line from `Origin Transform` to a target position.
 Draws multiple lines between pairs of points. More efficient than multiple Line gizmos.
 
 ## Serialised properties
-| Type | Property | Result  |
+| Type | `Property` | Result  |
 | ---- | -------- | ------- |
-| bool | Use Transform Array | Use transforms instead of directly setting each point as a world position. |
-| Vector3[] | Points | _Visible if `UseTransformArray` is **false**._ <br> Array of Vector3 point pairs for lines to be drawn between. |
-| Transform[] | Transform Points | _Visible if `Use Transform Array` is **true**._ <br> Array of Transform point pairs for lines to be drawn between. |
+| bool | `Use Transform Array` | Use transforms instead of directly setting each point as a world position. |
+| Vector3[] | `Points` | _Visible if `UseTransformArray` is **false**._ <br> Array of Vector3 point pairs for lines to be drawn between. |
+| Transform[] | `Transform Points` | _Visible if `Use Transform Array` is **true**._ <br> Array of Transform point pairs for lines to be drawn between. |
 
 ## Unity Docs
 [Unity - Scripting API: Gizmos.DrawLineList](https://docs.unity3d.com/ScriptReference/Gizmos.DrawLineList.html)
@@ -37,12 +37,12 @@ Draws multiple lines between pairs of points. More efficient than multiple Line 
 Draw a line between each point in the list.
 
 ## Serialised properties
-| Type | Property | Result  |
+| Type | `Property` | Result  |
 | ---- | -------- | ------- |
-| bool | Use Transform Array | Use transforms instead of directly setting each point as a world position. |
-| bool | Looped | Should the last point in the array draw a line back to the first point. |
-| Vector3[] | Points | _Visible if `UseTransformArray` is **false**._ <br> Array of Vector3 point pairs. |
-| Transform[] | Transform Points | _Visible if `Use Transform Array` is **true**._ <br> Array of Transform point pairs.|
+| bool | `Use Transform Array` | Use transforms instead of directly setting each point as a world position. |
+| bool | `Looped` | Should the last point in the array draw a line back to the first point. |
+| Vector3[] | `Points` | _Visible if `UseTransformArray` is **false**._ <br> Array of Vector3 point pairs. |
+| Transform[] | `Transform Points` | _Visible if `Use Transform Array` is **true**._ <br> Array of Transform point pairs.|
 
 ## Unity Docs
 [Unity - Scripting API: Gizmos.DrawLineStrip](https://docs.unity3d.com/ScriptReference/Gizmos.DrawLineStrip.html)
